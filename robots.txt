@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ad-enterprise.vercel.app/sitemap.xml
